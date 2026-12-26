@@ -1,0 +1,31 @@
+الصوت و«بديع» على Netlify (مجاني بحدود)
+==========================================
+
+1) ارفع المجلد كامل على GitHub (مع مجلد netlify وملف netlify.toml).
+2) في Netlify: Add new site > Import an existing project > GitHub > اختر المستودع > Deploy.
+   (السحب والإفلات في netlify.com/drop ما يشغّل الصوت، لازم الربط مع GitHub.)
+3) سوّ حساب مجاني في elevenlabs.io (بدون بطاقة).
+   من Profile > API Keys > Create API Key وانسخ المفتاح.
+4) في Netlify: Site configuration > Environment variables > Add a variable
+      Key:   ELEVENLABS_API_KEY
+      Value: المفتاح اللي نسخته
+   بعدها: Deploys > Trigger deploy > Deploy site.
+5) «بديع» بالذكاء الاصطناعي (Groq):
+   في console.groq.com > API Keys > Create API Key وانسخ المفتاح.
+   في Netlify > Environment variables أضف:
+      Key:   GROQ_API_KEY
+      Value: مفتاح Groq
+   بعدها Trigger deploy مرة ثانية.
+6) افتح موقعك (رابطه ينتهي بـ netlify.app) وجرّب «بديع» أو زر السماعة.
+
+ملاحظات:
+- الخطة المجانية تكفي تقريباً 10 إلى 20 دقيقة كلام بالشهر، وبعدها يرجع الموقع لصوت الجهاز تلقائياً.
+- المفتاح ما يظهر لأحد، يبقى داخل Netlify.
+- بدال ElevenLabs تقدر تستخدم Microsoft Azure (نص مليون حرف بالشهر مجاناً، وقد يطلب بطاقة):
+      AZURE_SPEECH_KEY    = مفتاح خدمة Speech
+      AZURE_SPEECH_REGION = المنطقة، مثل uaenorth أو westeurope
+- لو حطيت المفتاحين، يستخدم ElevenLabs.
+
+- «بديع» يجرب أكثر من موديل في Groq، ولما يخلص حد واحد ينتقل للي بعده.
+  ولما يخلص الكل، يجاوب من معلومات الدليل لين يتجدد الحد اليوم الثاني.
+- لا ترسل المفاتيح لأحد ولا تحطها داخل ملفات الموقع.
