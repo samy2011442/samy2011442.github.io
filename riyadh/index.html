@@ -21,7 +21,7 @@ window.__ovS=function(S){try{window.__S0=JSON.parse(JSON.stringify(S))}catch(e){
 <meta name="claude:search" content="An interactive visitor guide to Riyadh Al-Khabra in Qassim, Saudi Arabia, in ten languages: cafés, restaurants, sights, neighborhoods and services on cards and a map, a short film and an AI guide.">
 <meta name="claude:search" content="A bilingual visual guide to Riyadh Al-Khabra in Al-Qassim with cafés, restaurants, heritage sites, services, notable people, schools and awards, plus ratings, maps and a one-day plan. A talking guide character answers typed, spoken or photo questions. Night and day scenes with dunes and palms, sounds and a menu with ten languages.">
 <script>/* 🔊 رابط خدمة الصوت (worker.js على Cloudflare) — الصقه بين علامتي التنصيص. فاضي = صوت الجهاز */
-var AI_URL = /netlify\.app$/.test(location.hostname) ? "/.netlify/functions/ai" : ""; var TTS_URL = /netlify\.app$/.test(location.hostname) ? "/.netlify/functions/tts" : "";
+var AI_URL = location.hostname==="albadayea.netlify.app" ? "/.netlify/functions/ai" : /netlify\.app$/.test(location.hostname) ? "/api/ai" : ""; var TTS_URL = location.hostname==="albadayea.netlify.app" ? "/.netlify/functions/tts" : /netlify\.app$/.test(location.hostname) ? "/api/tts" : "";
 /* ✉️ بيانات «تواصل معنا» — تظهر لكل الزوار. اكتبها بين علامتي التنصيص */
 var CONTACT = { email: "", phone: "", x: "", ig: "", note: "" };
 /* 🎓 عن المشروع — اكتب اسمك ومدرستك إذا تبي يظهرون في قسم «عن المشروع» */

@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/api/ai"
+  to = "https://albadayea.netlify.app/.netlify/functions/ai"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/tts"
+  to = "https://albadayea.netlify.app/.netlify/functions/tts"
+  status = 200
+  force = true
