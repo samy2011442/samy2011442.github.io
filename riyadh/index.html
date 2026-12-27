@@ -45,6 +45,36 @@ var PUBLIC_AI_KEY = "";
  {
   "date": "2026-12-24",
   "type": "news",
+  "title_en": "Health centres to open on Saturdays",
+  "title_ar": "المراكز الصحية تفتح يوم السبت",
+  "summary_en": "From 1 January 2027, health centres in the governorate will see patients six days a week, Saturday included.",
+  "summary_ar": "من 1 يناير 2027، المراكز الصحية في المحافظة تستقبل المراجعين ستة أيام في الأسبوع، ومنها السبت.",
+  "source": "Riyadh Al-Khabra Baladna (X)",
+  "url": "https://x.com/rkbldna/status/2136159678421749805"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "news",
+  "title_en": "A hiking trail is on the way at Al-Nufaid",
+  "title_ar": "مسار هايكنج قادم في النفيّد",
+  "summary_en": "Al-Nufaid Heritage Village is one of three Al-Qassim hiking trails still being developed; four others are ready.",
+  "summary_ar": "بلدة النفيّد التراثية ضمن ثلاثة مسارات هايكنج قيد التطوير في القصيم، ومعها أربعة جاهزة.",
+  "source": "Riyadh Al-Khabra Baladna (X)",
+  "url": "https://x.com/rkbldna/status/2136036368300064875"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "article",
+  "title_en": "The “rawzana”: a shelf inside the wall",
+  "title_ar": "«الروزنة».. رف داخل الجدار",
+  "summary_en": "Old mud houses here kept tools and daily things in a niche cut into the thick wall instead of using furniture.",
+  "summary_ar": "فتحة في جدار الطين السميك، كان أهل البيوت القديمة يحفظون فيها أغراضهم بدل الأثاث.",
+  "source": "SPA",
+  "url": "https://www.spa.gov.sa/N2763563"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "news",
   "title_en": "New designs planned for commercial façades",
   "title_ar": "تصاميم جديدة لواجهات المحلات التجارية",
   "summary_en": "Qassim Municipality signed an engineering agreement for designs that upgrade the façades of commercial buildings in the governorate.",
@@ -161,6 +191,16 @@ var PUBLIC_AI_KEY = "";
   "summary_ar": "عشرون عاماً من المجسمات والجداريات والفراغات العامة — من الزبيل إلى الطاحونة — صارت جزءاً من هوية البلد.",
   "source": "Sabq",
   "url": "https://sabq.org/article/b6jx5xj"
+ },
+ {
+  "date": "2026-06-29",
+  "type": "news",
+  "title_en": "Iktihaf café opens in Al-Nufaid",
+  "title_ar": "افتتاح مقهى «اكتهاف» في النفيّد",
+  "summary_en": "The café opened in the heritage village during an evening that honoured the town’s successful students.",
+  "summary_ar": "المقهى افتتح داخل البلدة التراثية في أمسية كرّمت الطلاب الناجحين.",
+  "source": "Dora",
+  "url": "https://dora.sa/487864/"
  },
  {
   "date": "2026-04-30",
@@ -3144,7 +3184,7 @@ function csv(t){var rows=[],r=[],f="",q=false;for(var i=0;i<t.length;i++){var c=
  return rows.slice(1).map(function(a){var o={};h.forEach(function(k,j){o[k]=(a[j]||"").trim()});return o})}
 function norm(o,src){return {date:String(o.date||"").slice(0,10),type:/article|مقال/i.test(o.type||"")?"article":"news",title_en:o.title_en||o.title||"",title_ar:o.title_ar||o.title_en||o.title||"",summary_en:o.summary_en||o.summary||"",summary_ar:o.summary_ar||o.summary_en||o.summary||"",source:o.source||"",url:safeUrl(o.url),from:src}}
 function ok(o){return o.title_en||o.title_ar}
-var SRCAR={"Ahwal": "أحوال", "Akhbaar24": "أخبار 24", "Sada Tabuk": "صدى تبوك", "Dora": "درة", "Sabq": "سبق", "Al-Madina": "المدينة", "Ministry of Education": "وزارة التعليم", "Slaati": "صلاتي", "Sahm News": "سهم الإخبارية", "Ajel": "عاجل", "Saudipedia": "سعوديبيديا", "Okaz": "عكاظ"};
+var SRCAR={"Riyadh Al-Khabra Baladna (X)": "رياض الخبراء بلدنا (X)", "SPA": "واس", "Ahwal": "أحوال", "Akhbaar24": "أخبار 24", "Sada Tabuk": "صدى تبوك", "Dora": "درة", "Sabq": "سبق", "Al-Madina": "المدينة", "Ministry of Education": "وزارة التعليم", "Slaati": "صلاتي", "Sahm News": "سهم الإخبارية", "Ajel": "عاجل", "Saudipedia": "سعوديبيديا", "Okaz": "عكاظ"};
 function srcName(n){return AR()&&SRCAR[n]?SRCAR[n]:n}
 function fmtDate(d){if(!d)return "";var p=d.split("-"),y=+p[0],m=p[1]?+p[1]-1:null,day=p[2]?+p[2]:null;if(!y)return d;
  var mEn=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],mAr=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
